@@ -17,6 +17,8 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that introduces balanced *
   * As well as *Sulfur Cubes*.
 * **Balanced Heat Limit**
   * Due to copper's lower melting point, **Copper Buckets** *CANNOT* hold *lava*-keeping the vanilla *Iron Bucket* essential for Nether portals and high-temperature tasks.
+* **Mod Compatibility**
+  - All Copper Buckets are registered under standard bucket tags (such as #c:buckets/water, #c:buckets/milk, #c:buckets/empty, etc.), ensuring full compatibility with any crafting recipes from other mods that accept standard buckets.
 
 ---
 

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#c:buckets/empty",
+    "#c:buckets/water",
+    "#c:buckets/milk",
+    "#c:buckets/powder_snow",
+    "#c:buckets/entity_water",
+    "xcopperbucket:copper_sulfur_cube_bucket"
+  ]
+}

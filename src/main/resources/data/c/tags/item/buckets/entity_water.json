@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "xcopperbucket:copper_cod_bucket",
+    "xcopperbucket:copper_salmon_bucket",
+    "xcopperbucket:copper_tropical_fish_bucket",
+    "xcopperbucket:copper_pufferfish_bucket",
+    "xcopperbucket:copper_axolotl_bucket",
+    "xcopperbucket:copper_tadpole_bucket"
+  ]
+}
